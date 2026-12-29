@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-08",
+  "updated": "2026-12-29",
   "source": "manual",
   "assignments": [
     {
@@ -1790,6 +1790,45 @@
         "robins"
       ],
       "notes": ""
+    },
+    {
+      "id": "s52",
+      "title": "January AMA Coffee Chat",
+      "date": "2027-01-08",
+      "time": "08:30",
+      "endTime": "09:30",
+      "location": "Smoky Mug, Northside, 2930 North Ave, Richmond, VA 23222",
+      "tags": [
+        "networking",
+        "social"
+      ],
+      "notes": "Kick off the new year with a cup of coffee and connections with fellow marketers. A fun and informal morning of conversation, networking and community building."
+    },
+    {
+      "id": "s53",
+      "title": "ACG 2nd Thursdays Young Professional Coffee Networking",
+      "date": "2027-01-14",
+      "time": "08:00",
+      "endTime": "09:30",
+      "location": "Daisy's at Tredegar, 500 Tredegar Street, Richmond, VA 23219",
+      "tags": [
+        "networking"
+      ],
+      "notes": "Connect with fellow young professionals over coffee with ACG Richmond. The first cup is on ACG; bring your curiosity, energy, and a few business cards. Open to non-members 35 and under."
+    },
+    {
+      "id": "s54",
+      "title": "Graduate Programs Terrace Tailgate",
+      "date": "2027-01-16",
+      "time": "15:30",
+      "endTime": "",
+      "location": "Robins Center",
+      "tags": [
+        "robins",
+        "social",
+        "networking"
+      ],
+      "notes": "Doors open 3:30 PM; tip off 4:30 PM. Richmond Spiders vs. Rhode Island Rams. Graduate Programs faculty, staff, students, alumni and families welcome. Food and networking; wear your red and blue! Free. RSVP by Jan 7 (space is limited). Children 3 and under do not require a ticket."
     }
   ]
 }
