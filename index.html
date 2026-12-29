@@ -697,6 +697,10 @@ async function loadData(){
   if(!baseSoc.length)baseSoc=DEFAULT_SOCIAL.map(e=>({...e}));
   rebuild();
   const now=new Date();
+  // Open every calendar on the current month (clamped to the range in MONTHS)
+  let curIdx=MONTHS.findIndex(m=>m.year===now.getFullYear()&&m.month===now.getMonth());
+  if(curIdx<0)curIdx=now<new Date(MONTHS[0].year,MONTHS[0].month,1)?0:MONTHS.length-1;
+  activeMonth=dueMonth=socMonth=curIdx;
   calWeekStart=getMonday(now);dueWeekStart=getMonday(now);socWeekStart=getMonday(now);
   render();
   // Listen to Firebase for shared social events — live updates
